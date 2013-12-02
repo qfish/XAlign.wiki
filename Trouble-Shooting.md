@@ -1,4 +1,6 @@
-## Shortcut Conflicts (快捷键冲突如何解决?)
+## Shortcut Conflicts
+
+快捷键冲突如何解决? 貌似与XVim冲突了，罪过~ :) 按照下面的步骤自己设一个吧~
 
 1. 直接修改插件配置文件
     1. 打开终端
