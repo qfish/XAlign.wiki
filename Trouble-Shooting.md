@@ -19,5 +19,5 @@
 3. key & mask
 ```
     mask : [ cmd | ctrl | shift ]
-    key  : any other character on keyboard, [a-z] is recommaned.
+    key  : any other character on keyboard, [a-z] is recommended.
 ```
