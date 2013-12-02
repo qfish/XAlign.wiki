@@ -1,0 +1,21 @@
+## 快捷键冲突如何解决?
+
+1. 直接修改插件配置文件
+    1. 打开终端
+     ```
+     open ~/Library/Application\ Support/Developer/Shared/Xcode/Plug-ins/XAlign.xcplugin/Contents/Resources/patterns.plist 
+    ```
+    2. 在这里修改
+
+        ![c59171e5-4d01-4a79-a592-b6af081c0f0b](https://f.cloud.github.com/assets/679824/1655910/262e47fa-5b6a-11e3-8ef8-c3660d17bc42.png)
+     
+2. 重新编译
+   
+   在`/main/main/patterns.plist`里，如上图修改。
+   然后 `cmd+b` 新的build会自动覆盖已安装的插件
+
+3. key & mask
+```
+    mask : [ cmd | ctrl | shift ]
+    key  : any other character on keyboard, [a-z] is recommaned.
+```
