@@ -1,4 +1,10 @@
-## Shortcut Conflicts
+### **Shortcut Conflicts** or **Customize Shortcit**
+it is just so easy ~ 
+
+1. Find the menu in Xcode, path is: `Xcode -> Edit -> XAlign -> Setting`
+2. Type the character you love, press `enter`, then check the XAlign Menu again. If it works, there'll be the shortcut shown after the `Auto Align`, or your shortcut conflicts with the Xcode defaults. You'd better change another one, or modify the defauls, which is in the `Xcode Prefrences -> Keybings`.
+
+### ~~Shortcut Conflicts~~ (OLD)
 
 快捷键冲突如何解决? 貌似与XVim冲突了，罪过~ :) 按照下面的步骤自己设一个吧~
 
