@@ -11,7 +11,7 @@ it is just so easy ~
 1. 直接修改插件配置文件
     1. 打开终端
      ```
-     open ~/Library/Application\ Support/Developer/Shared/Xcode/Plug-ins/XAlign.xcplugin/Contents/Resources/patterns.plist 
+     open ~/Library/Application\ Support/Developer/Shared/Xcode/Plug-ins/XAlign.xcplugin/Contents/Resources/patterns.plist (勘误1)
     ```
     2. 在这里修改
 
@@ -27,3 +27,5 @@ it is just so easy ~
     mask : [ cmd | ctrl | shift ]
     key  : any other character on keyboard, [a-z] is recommended.
 ```
+
+(勘误1)  open ~/Library/Application\ Support/Developer/Shared/Xcode/Plug-ins/XAlign.xcplugin/Contents/Resources/setting.plist
